@@ -21,9 +21,20 @@ const Form = () => {
           alignItems: "center",
           justifyContent: "center",
           gap: "25px",
-          padding: "100px 30px",
+          padding: "50px 30px",
         }}
-      >
+      ><div>
+        <h1
+          style={{
+            color: "#21343F",
+            fontWeight: "bold",
+            fontSize: "40px",
+            textAlign: "center",
+          }}
+        >
+          Get In Touch
+        </h1>
+      </div>
         <input
           type="text"
           name="name"

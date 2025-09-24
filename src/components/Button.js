@@ -11,9 +11,9 @@ const Button = () => {
           border: "none",
           outline: "none",
           borderRadius: "10px",
-          padding: "12px 25px",
+          padding: "8px 25px",
           marginTop: "20px",
-          marginLeft: "130px",
+        
         }}
       >
         Hire Us

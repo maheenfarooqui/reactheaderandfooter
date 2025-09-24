@@ -35,7 +35,10 @@ function App() {
           together.
         </p>
       </div>
-      <Button />
+      <div style={{ marginLeft: "130px" }}>
+        <Button />
+      </div>
+
       <div>
         <h1
           style={{
@@ -50,19 +53,6 @@ function App() {
         </h1>
       </div>
       <Card />
-      <div>
-        <h1
-          style={{
-            color: "#21343F",
-            fontWeight: "bold",
-            fontSize: "40px",
-            textAlign: "center",
-            marginTop: "40px",
-          }}
-        >
-          Get In Touch
-        </h1>
-      </div>
       <Form />
       <Footer />
     </div>

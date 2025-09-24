@@ -1,4 +1,5 @@
 import React from "react";
+import Button from "./Button";
 
 const Card = () => {
   return (
@@ -19,7 +20,7 @@ const Card = () => {
           width: "300px",
           border: "1px solid #00BCD4",
           borderRadius: "5px",
-          padding: "20px",
+          padding: "40px 20px",
           boxShadow: "0 4px 6px rgba(0, 0, 0, 0.1)",
         }}
       >
@@ -27,6 +28,7 @@ const Card = () => {
           Graphic Design
         </h1>
         <p>Creative branding and visual designs tailored to your business.</p>
+        <Button />
       </div>
       <div
         style={{
@@ -36,12 +38,13 @@ const Card = () => {
           width: "300px",
           border: "1px solid #00BCD4",
           borderRadius: "5px",
-          padding: "20px",
+          padding: "40px 20px",
           boxShadow: "0 4px 6px rgba(0, 0, 0, 0.1)",
         }}
       >
         <h1 style={{ color: "#00BCD4", fontWeight: "normal" }}>Web Design</h1>
         <p>Responsive and user-friendly websites built with clean code.</p>
+        <Button />
       </div>
       <div
         style={{
@@ -51,12 +54,13 @@ const Card = () => {
           width: "300px",
           border: "1px solid #00BCD4",
           borderRadius: "5px",
-          padding: "20px",
+          padding: "40px 20px",
           boxShadow: "0 4px 6px rgba(0, 0, 0, 0.1)",
         }}
       >
         <h1 style={{ color: "#00BCD4", fontWeight: "normal" }}>SEO Services</h1>
         <p>Boost your visibility with expert SEO optimization strategies.</p>
+        <Button />
       </div>
     </div>
   );
